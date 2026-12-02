@@ -1,0 +1,139 @@
+*{
+    margin: 0;
+}
+h1{
+    text-align: center;
+}
+
+.main{
+    background-color: aquamarine;
+    width: 600px;
+    height: 600px;
+    margin: 0px auto;
+}
+.a{
+    background-color: salmon ;
+    width: 600px;
+    height: 100px;
+}
+.a .aa{
+    background-color: blueviolet;
+    width: 200px;
+    height: 100px;
+    float: left;
+}
+.a .ab{
+    background-color: rgb(47, 67, 89);
+    width: 200px;
+    height: 100px;
+    float: left;
+}
+.a .ab .aba{
+    background-color: rgb(146, 11, 23);
+    width: 200px;
+    height: 70px
+    
+    
+}
+.a .ab .aba .aba1{
+    background-color: rgb(17, 211, 150);
+    width: 100px;
+    height: 70px;
+    float: left;
+    
+}
+.a .ab .aba .aba2{
+    background-color: rgb(194, 7, 251);
+    width: 100px;
+    height: 70px;
+    float: right;
+}
+
+
+.a .ab .abb{
+    background-color: rgb(12, 131, 228);
+    width: 200px;
+    height: 30px;
+    
+}
+.a .ac{
+    background-color: rgb(90, 201, 17);
+    width: 200px;
+    height: 100px;
+    float: left;
+}
+.b{
+    background-color: bisque;
+    width: 600px;
+    height: 200px;
+
+}
+.b .ba{
+    background-color: rgb(252, 8, 8);
+    width: 150px;
+    height: 200px;
+    float: left;
+    
+}
+.b .ba .baa{
+    background-color: rgb(154, 222, 8);
+    width: 150px;
+    height: 100px;
+    float: left;
+}
+.b .ba .bab{
+    background-color: rgb(222, 8, 119);
+    width: 150px;
+    height: 100px;
+    float: left;
+}
+.b .ba .bab .bab1{
+    background-color: rgb(38, 54, 3);
+    width: 75px;
+    height: 100px;
+    float: left;
+}
+.b .ba .bab .bab2{
+    background-color: rgb(238, 241, 233);
+    width: 75px;
+    height: 100px;
+    float: left;
+}
+.b .bb{
+    background-color: rgb(250, 116, 5);
+    width: 150px;
+    height: 200px;
+    float: left;
+}
+    .b .bb .bba{
+    background-color: rgb(19, 149, 90);
+    width: 150px;
+    height: 66.3px;
+    float: left;
+}
+.b .bb .bbb{
+    background-color: rgb(239, 5, 161);
+    width: 150px;
+    height: 66.3px;
+    float: left;
+}
+.b .bb .bbc{
+    background-color: rgb(53, 10, 105);
+    width: 150px;
+    height: 66.3px;
+    float: left;
+}
+
+    
+    
+    
+
+.b .bc{
+    background-color: blue;
+    width: 300px;
+    height: 200px;
+    float: left;
+}
+
+
+
